@@ -1,0 +1,14 @@
+{
+  "name": "youtube-channel",
+  "description": "Make demo videos and publish them on your YouTube channel (English and French).",
+  "owner": {
+    "name": "jherard-fr"
+  },
+  "plugins": [
+    {
+      "name": "youtube-channel",
+      "source": "./",
+      "description": "Make demo videos (web interface recording or photo slideshow, synthetic voice-over, subtitles) and publish them on your YouTube channel by driving YouTube Studio: uploads, playlists, end screens (English and French)."
+    }
+  ]
+}

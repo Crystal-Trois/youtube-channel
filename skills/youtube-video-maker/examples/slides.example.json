@@ -1,0 +1,11 @@
+{
+  "viewport": [1280, 720],
+  "background": "#16161b",
+  "accent": "#4fd1c5",
+  "slides": [
+    {"title": "The problem", "image": "photos/problem.jpg", "text": "First, the problem we wanted to solve."},
+    {"title": "The hardware", "image": "photos/hardware.jpg", "text": "Then the hardware, step by step."},
+    {"title": "The result", "image": "photos/result.jpg", "text": "And finally the result, ready to use."},
+    {"full": true, "title": "your-site.example", "text": "Source code and instructions: your-site.example"}
+  ]
+}

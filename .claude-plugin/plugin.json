@@ -1,0 +1,19 @@
+{
+  "name": "youtube-channel",
+  "version": "1.0.0",
+  "description": "Make demo videos (web interface recording or photo slideshow, synthetic voice-over, subtitles) and publish them on your YouTube channel by driving YouTube Studio: uploads, playlists, end screens (English and French).",
+  "author": {
+    "name": "jherard-fr"
+  },
+  "repository": "https://github.com/Crystal-Trois/youtube-channel",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "video",
+    "voice-over",
+    "subtitles",
+    "playlist",
+    "playwright",
+    "ffmpeg"
+  ]
+}

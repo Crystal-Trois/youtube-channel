@@ -1,0 +1,21 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewport": [1280, 720],
+  "steps": [
+    {
+      "say": "This is the dashboard: all your projects in one place.",
+      "do": [{"wait": 500}]
+    },
+    {
+      "say": "Click a project to open its details.",
+      "do": [{"click": "a.project"}]
+    },
+    {
+      "say": "Fill in the form and send it. The result appears right away.",
+      "do": [
+        {"fill": ["input[name=title]", "Demo"]},
+        {"click": "button[type=submit]"}
+      ]
+    }
+  ]
+}
